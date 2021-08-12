@@ -5,4 +5,4 @@ Welcome to the grazer wiki!
    - [JSON Input](Use%20Grazer#json-input)
 
 2. [Extend Grazer](Extend%20Grazer)
-3. [Contributing to Grazer](Contribute)
+3. [Contribute to Grazer](Contribute)
