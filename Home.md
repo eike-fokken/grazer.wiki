@@ -1,8 +1,8 @@
 Welcome to the grazer wiki!
 
-1. [Use Grazer](Use%20Grazer)
-   - [Command Line Interface/Gui](Use%20Grazer#command-line-interfacegui)
-   - [JSON Input](Use%20Grazer#json-input)
+1. [Use Grazer](use-grazer)
+   - [Command Line Interface/Gui](use-grazer#command-line-interfacegui)
+   - [JSON Input](use-grazer#json-input)
 
-2. [Extend Grazer](Extend%20Grazer)
-3. [Contribute to Grazer](Contribute)
+2. [Extend Grazer](extend-grazer)
+3. [Contribute to Grazer](contribute)
